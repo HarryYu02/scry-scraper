@@ -1,0 +1,22 @@
+# env file
+.env
+
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+
+# Tooling caches (Linting, Formatting, Typing)
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+
